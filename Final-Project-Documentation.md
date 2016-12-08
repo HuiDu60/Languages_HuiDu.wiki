@@ -6,6 +6,7 @@ If participants stir this line using their finger, the birds will fly away. Afte
 
 •	A link to the code
 https://github.com/HuiDu60/Languages_HuiDu/tree/master/FinalProject
+
 •	Image documentation
 https://github.com/HuiDu60/Languages_HuiDu/tree/master/FinalProjectImages
 https://www.youtube.com/watch?v=X6_nwFlBZHM
