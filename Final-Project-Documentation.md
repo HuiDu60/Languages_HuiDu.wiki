@@ -9,5 +9,6 @@ https://github.com/HuiDu60/Languages_HuiDu/tree/master/FinalProject
 •	Image documentation
 https://github.com/HuiDu60/Languages_HuiDu/tree/master/FinalProjectImages
 https://www.youtube.com/watch?v=X6_nwFlBZHM
+
 •	Evaluation
 During the final exhibition, people interact with this project as expected. Sone changes and additions I want to make in this project are that, making more birds and birds' behaviors in the video part, and thinking a better way to exhibit it as the a installation.
